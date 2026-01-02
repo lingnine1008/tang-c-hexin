@@ -1,0 +1,14 @@
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\bin\Debug\net8.0\Lesson 5 成员属性.exe
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\bin\Debug\net8.0\Lesson 5 成员属性.deps.json
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\bin\Debug\net8.0\Lesson 5 成员属性.runtimeconfig.json
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\bin\Debug\net8.0\Lesson 5 成员属性.dll
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\bin\Debug\net8.0\Lesson 5 成员属性.pdb
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\Lesson 5 成员属性.GeneratedMSBuildEditorConfig.editorconfig
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\Lesson 5 成员属性.AssemblyInfoInputs.cache
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\Lesson 5 成员属性.AssemblyInfo.cs
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\Lesson 5 成员属性.csproj.CoreCompileInputs.cache
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\Lesson 5 成员属性.dll
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\refint\Lesson 5 成员属性.dll
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\Lesson 5 成员属性.pdb
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\Lesson 5 成员属性.genruntimeconfig.cache
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\Lesson 5 成员属性\obj\Debug\net8.0\ref\Lesson 5 成员属性.dll

@@ -1,0 +1,14 @@
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\bin\Debug\net8.0\唐老狮核心课程.exe
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\bin\Debug\net8.0\唐老狮核心课程.deps.json
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\bin\Debug\net8.0\唐老狮核心课程.runtimeconfig.json
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\bin\Debug\net8.0\唐老狮核心课程.dll
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\bin\Debug\net8.0\唐老狮核心课程.pdb
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\唐老狮核心课程.GeneratedMSBuildEditorConfig.editorconfig
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\唐老狮核心课程.AssemblyInfoInputs.cache
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\唐老狮核心课程.AssemblyInfo.cs
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\唐老狮核心课程.csproj.CoreCompileInputs.cache
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\唐老狮核心课程.dll
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\refint\唐老狮核心课程.dll
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\唐老狮核心课程.pdb
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\唐老狮核心课程.genruntimeconfig.cache
+D:\c++\项目组\唐老狮核心课程\唐老狮核心课程\唐老狮核心课程\obj\Debug\net8.0\ref\唐老狮核心课程.dll

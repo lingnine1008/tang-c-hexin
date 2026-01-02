@@ -1,0 +1,397 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8477DB78-D904-4BDD-8FAA-2E566D08237B}|Lesson24 string\\Lesson24 string.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson24 string\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8477DB78-D904-4BDD-8FAA-2E566D08237B}|Lesson24 string\\Lesson24 string.csproj|solutionrelative:lesson24 string\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2FBAAC-DE7B-4531-BA37-ED73687A753F}|Lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5\\Lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2FBAAC-DE7B-4531-BA37-ED73687A753F}|Lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5\\Lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5.csproj|solutionrelative:lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F5689FC-6E0E-4F8E-BAAB-D69F3BF8407C}|Lesson22 \u547D\u540D\u7A7A\u95F4\\Lesson22 \u547D\u540D\u7A7A\u95F4.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson22 \u547D\u540D\u7A7A\u95F4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F5689FC-6E0E-4F8E-BAAB-D69F3BF8407C}|Lesson22 \u547D\u540D\u7A7A\u95F4\\Lesson22 \u547D\u540D\u7A7A\u95F4.csproj|solutionrelative:lesson22 \u547D\u540D\u7A7A\u95F4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1720C483-6D99-4BB7-B99B-3438AE034A51}|Lesson21 \u5BC6\u5C01\u65B9\u6CD5\\Lesson21 \u5BC6\u5C01\u65B9\u6CD5.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson21 \u5BC6\u5C01\u65B9\u6CD5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1720C483-6D99-4BB7-B99B-3438AE034A51}|Lesson21 \u5BC6\u5C01\u65B9\u6CD5\\Lesson21 \u5BC6\u5C01\u65B9\u6CD5.csproj|solutionrelative:lesson21 \u5BC6\u5C01\u65B9\u6CD5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5418E5FE-CA9B-4A62-88C1-18F5E59CF0A5}|Lesson20 \u63A5\u53E3\\Lesson20 \u63A5\u53E3.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson20 \u63A5\u53E3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5418E5FE-CA9B-4A62-88C1-18F5E59CF0A5}|Lesson20 \u63A5\u53E3\\Lesson20 \u63A5\u53E3.csproj|solutionrelative:lesson20 \u63A5\u53E3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D69E24EE-CF1D-42A0-984D-BC924065B135}|Lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1\\Lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D69E24EE-CF1D-42A0-984D-BC924065B135}|Lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1\\Lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1.csproj|solutionrelative:lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFB01B74-E7C1-45E9-9500-5F7180221B77}|Lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570\\Lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFB01B74-E7C1-45E9-9500-5F7180221B77}|Lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570\\Lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570.csproj|solutionrelative:lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9CA766F-EFDF-45CC-B29F-24E3A0E60381}|Lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570\\Lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9CA766F-EFDF-45CC-B29F-24E3A0E60381}|Lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570\\Lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570.csproj|solutionrelative:lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A416E6-92CB-4782-80FC-74F7613B08CB}|Lesson 18 \u591A\u6001vob\\Lesson 18 \u591A\u6001vob.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 18 \u591A\u6001vob\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A416E6-92CB-4782-80FC-74F7613B08CB}|Lesson 18 \u591A\u6001vob\\Lesson 18 \u591A\u6001vob.csproj|solutionrelative:lesson 18 \u591A\u6001vob\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2932F98-F7E3-4CE5-93E9-21E8170B50AA}|Lesson 17 \u5BC6\u5C01\u7C7B\\Lesson 17 \u5BC6\u5C01\u7C7B.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 17 \u5BC6\u5C01\u7C7B\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2932F98-F7E3-4CE5-93E9-21E8170B50AA}|Lesson 17 \u5BC6\u5C01\u7C7B\\Lesson 17 \u5BC6\u5C01\u7C7B.csproj|solutionrelative:lesson 17 \u5BC6\u5C01\u7C7B\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE5A840-D329-47B3-AFA7-D2352E6E2CFA}|Lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570\\Lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE5A840-D329-47B3-AFA7-D2352E6E2CFA}|Lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570\\Lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570.csproj|solutionrelative:lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA2F407-C68E-4E38-BC7E-BACE07E934E7}|Lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219\\Lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FA2F407-C68E-4E38-BC7E-BACE07E934E7}|Lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219\\Lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219.csproj|solutionrelative:lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1EC66A5-F4B6-4ECA-8199-C9F9B1DF084E}|Lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5\\Lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1EC66A5-F4B6-4ECA-8199-C9F9B1DF084E}|Lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5\\Lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5.csproj|solutionrelative:lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC159968-577E-4217-B5FB-8BBCE8222628}|Lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D\\Lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC159968-577E-4217-B5FB-8BBCE8222628}|Lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D\\Lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D.csproj|solutionrelative:lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41E33DB8-720E-4566-8832-C202B5E3F95E}|Lesson 10 \u62D3\u5C55\u65B9\u6CD5\\Lesson 10 \u62D3\u5C55\u65B9\u6CD5.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 10 \u62D3\u5C55\u65B9\u6CD5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41E33DB8-720E-4566-8832-C202B5E3F95E}|Lesson 10 \u62D3\u5C55\u65B9\u6CD5\\Lesson 10 \u62D3\u5C55\u65B9\u6CD5.csproj|solutionrelative:lesson 10 \u62D3\u5C55\u65B9\u6CD5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED245BEC-066D-4B54-9AA5-2D9D8EAD94FE}|Lesson 7 \u9759\u6001\u6210\u5458\\Lesson 7 \u9759\u6001\u6210\u5458.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 7 \u9759\u6001\u6210\u5458\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED245BEC-066D-4B54-9AA5-2D9D8EAD94FE}|Lesson 7 \u9759\u6001\u6210\u5458\\Lesson 7 \u9759\u6001\u6210\u5458.csproj|solutionrelative:lesson 7 \u9759\u6001\u6210\u5458\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{955534CA-5139-4B5B-B214-8893D14B88A1}|Lesson 6 \u7D22\u5F15\u5668\\Lesson 6 \u7D22\u5F15\u5668.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 6 \u7D22\u5F15\u5668\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{955534CA-5139-4B5B-B214-8893D14B88A1}|Lesson 6 \u7D22\u5F15\u5668\\Lesson 6 \u7D22\u5F15\u5668.csproj|solutionrelative:lesson 6 \u7D22\u5F15\u5668\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C8F3A22-6C5E-4BB6-8947-946D6953ACC9}|Lesson 5 \u6210\u5458\u5C5E\u6027\\Lesson 5 \u6210\u5458\u5C5E\u6027.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 5 \u6210\u5458\u5C5E\u6027\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C8F3A22-6C5E-4BB6-8947-946D6953ACC9}|Lesson 5 \u6210\u5458\u5C5E\u6027\\Lesson 5 \u6210\u5458\u5C5E\u6027.csproj|solutionrelative:lesson 5 \u6210\u5458\u5C5E\u6027\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{834690A5-62B5-43AE-A4D3-EC6A0F74D3F1}|Lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570\\Lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{834690A5-62B5-43AE-A4D3-EC6A0F74D3F1}|Lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570\\Lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570.csproj|solutionrelative:lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54CA1DB6-FA36-4F86-ABB6-62C9F7CC15CC}|Lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26\\Lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54CA1DB6-FA36-4F86-ABB6-62C9F7CC15CC}|Lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26\\Lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26.csproj|solutionrelative:lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F2B70F5-0BCE-48D6-8FEF-1B13A5241810}|Lesson 3\u6210\u5458\u65B9\u6CD5\\Lesson 3\u6210\u5458\u65B9\u6CD5.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 3\u6210\u5458\u65B9\u6CD5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F2B70F5-0BCE-48D6-8FEF-1B13A5241810}|Lesson 3\u6210\u5458\u65B9\u6CD5\\Lesson 3\u6210\u5458\u65B9\u6CD5.csproj|solutionrelative:lesson 3\u6210\u5458\u65B9\u6CD5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BEA4C9-387D-4741-B4A7-F02C2D56D224}|Lesson 1 \u7C7B\u548C\u5BF9\u8C61\\Lesson 1 \u7C7B\u548C\u5BF9\u8C61.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\lesson 1 \u7C7B\u548C\u5BF9\u8C61\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5BEA4C9-387D-4741-B4A7-F02C2D56D224}|Lesson 1 \u7C7B\u548C\u5BF9\u8C61\\Lesson 1 \u7C7B\u548C\u5BF9\u8C61.csproj|solutionrelative:lesson 1 \u7C7B\u548C\u5BF9\u8C61\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91CD710B-2A61-4A75-8653-6E89592B1B45}|\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B.csproj|d:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91CD710B-2A61-4A75-8653-6E89592B1B45}|\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B.csproj|solutionrelative:\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson24 string\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson24 string\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson24 string\\Program.cs*",
+              "RelativeToolTip": "Lesson24 string\\Program.cs*",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAIwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:17:03.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5\\Program.cs",
+              "RelativeToolTip": "Lesson23  \u4E07\u7269\u4E4B\u7236\u7684\u65B9\u6CD5\\Program.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAIwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:03:22.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson22 \u547D\u540D\u7A7A\u95F4\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson22 \u547D\u540D\u7A7A\u95F4\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson22 \u547D\u540D\u7A7A\u95F4\\Program.cs",
+              "RelativeToolTip": "Lesson22 \u547D\u540D\u7A7A\u95F4\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:49:26.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson21 \u5BC6\u5C01\u65B9\u6CD5\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson21 \u5BC6\u5C01\u65B9\u6CD5\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson21 \u5BC6\u5C01\u65B9\u6CD5\\Program.cs",
+              "RelativeToolTip": "Lesson21 \u5BC6\u5C01\u65B9\u6CD5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:49:02.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson20 \u63A5\u53E3\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson20 \u63A5\u53E3\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson20 \u63A5\u53E3\\Program.cs",
+              "RelativeToolTip": "Lesson20 \u63A5\u53E3\\Program.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAALYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:27:29.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570\\Program.cs",
+              "RelativeToolTip": "Lesson19 \u62BD\u8C61\u7C7B\u548C\u62BD\u8C61\u51FD\u6570\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T08:07:53.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 17 \u5BC6\u5C01\u7C7B\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 17 \u5BC6\u5C01\u7C7B\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 17 \u5BC6\u5C01\u7C7B\\Program.cs",
+              "RelativeToolTip": "Lesson 17 \u5BC6\u5C01\u7C7B\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAADwv0wAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T13:10:02.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1\\Program.cs",
+              "RelativeToolTip": "Lesson16 \u4E07\u7269\u4E4B\u7236 \u88C5\u7BB1\u548C\u62C6\u7BB1\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:59:53.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570\\Program.cs",
+              "RelativeToolTip": "Lesson 15  \u7EE7\u627F\u4E2D\u7684\u6784\u9020\u51FD\u6570\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA1wDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T09:11:58.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219\\Program.cs",
+              "RelativeToolTip": "Lesson 14 \u91CC\u6C0F\u66FF\u6362\u539F\u5219\\Program.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAqwHIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T14:36:13.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5\\Program.cs",
+              "RelativeToolTip": "Lesson 13 \u7EE7\u627F\u7684\u57FA\u672C\u6982\u5FF5\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:13:44.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D\\Program.cs",
+              "RelativeToolTip": "Lesson 11 \u8FD0\u7B97\u7B26\u91CD\u8F7D\\Program.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAmwGAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T08:57:45.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 10 \u62D3\u5C55\u65B9\u6CD5\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 10 \u62D3\u5C55\u65B9\u6CD5\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 10 \u62D3\u5C55\u65B9\u6CD5\\Program.cs",
+              "RelativeToolTip": "Lesson 10 \u62D3\u5C55\u65B9\u6CD5\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAswEEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T02:53:59.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570\\Program.cs",
+              "RelativeToolTip": "Lesson 8 \u9759\u6001\u7C7B\u548C\u9759\u6001\u6784\u9020\u51FD\u6570\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T01:52:29.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 18 \u591A\u6001vob\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 18 \u591A\u6001vob\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 18 \u591A\u6001vob\\Program.cs",
+              "RelativeToolTip": "Lesson 18 \u591A\u6001vob\\Program.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAIwNEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:06:16.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 7 \u9759\u6001\u6210\u5458\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 7 \u9759\u6001\u6210\u5458\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 7 \u9759\u6001\u6210\u5458\\Program.cs",
+              "RelativeToolTip": "Lesson 7 \u9759\u6001\u6210\u5458\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:06:25.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 6 \u7D22\u5F15\u5668\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 6 \u7D22\u5F15\u5668\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 6 \u7D22\u5F15\u5668\\Program.cs",
+              "RelativeToolTip": "Lesson 6 \u7D22\u5F15\u5668\\Program.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowHkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:16:03.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 5 \u6210\u5458\u5C5E\u6027\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 5 \u6210\u5458\u5C5E\u6027\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 5 \u6210\u5458\u5C5E\u6027\\Program.cs",
+              "RelativeToolTip": "Lesson 5 \u6210\u5458\u5C5E\u6027\\Program.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAswIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:35:06.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570\\Program.cs",
+              "RelativeToolTip": "Lesson 4 \u6784\u9020\uFF0C\u6790\u6784\u51FD\u6570\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T01:52:49.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 3\u6210\u5458\u65B9\u6CD5\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 3\u6210\u5458\u65B9\u6CD5\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 3\u6210\u5458\u65B9\u6CD5\\Program.cs",
+              "RelativeToolTip": "Lesson 3\u6210\u5458\u65B9\u6CD5\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwCEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:02:37.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26\\Program.cs",
+              "RelativeToolTip": "Lesson2 \u6210\u5458\u53D8\u91CF\u548C\u8BBF\u95EE\u4FEE\u9970\u7B26\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T01:35:28.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 1 \u7C7B\u548C\u5BF9\u8C61\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson 1 \u7C7B\u548C\u5BF9\u8C61\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\Lesson 1 \u7C7B\u548C\u5BF9\u8C61\\Program.cs",
+              "RelativeToolTip": "Lesson 1 \u7C7B\u548C\u5BF9\u8C61\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T01:00:34.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\\Program.cs",
+              "RelativeDocumentMoniker": "\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\\Program.cs",
+              "ToolTip": "D:\\c\u002B\u002B\\\u9879\u76EE\u7EC4\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\u5B66\u4E60\\\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\\Program.cs",
+              "RelativeToolTip": "\u5510\u8001\u72EE\u6838\u5FC3\u8BFE\u7A0B\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T01:00:11.41Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

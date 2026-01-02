@@ -1,0 +1,14 @@
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\bin\Debug\net8.0\Lesson24 string.exe
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\bin\Debug\net8.0\Lesson24 string.deps.json
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\bin\Debug\net8.0\Lesson24 string.runtimeconfig.json
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\bin\Debug\net8.0\Lesson24 string.dll
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\bin\Debug\net8.0\Lesson24 string.pdb
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\Lesson24 string.GeneratedMSBuildEditorConfig.editorconfig
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\Lesson24 string.AssemblyInfoInputs.cache
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\Lesson24 string.AssemblyInfo.cs
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\Lesson24 string.csproj.CoreCompileInputs.cache
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\Lesson24 string.dll
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\refint\Lesson24 string.dll
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\Lesson24 string.pdb
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\Lesson24 string.genruntimeconfig.cache
+D:\c++\项目组\唐老狮核心课程学习\Lesson24 string\obj\Debug\net8.0\ref\Lesson24 string.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Lesson 17 密封类/1.0.0": {
+        "runtime": {
+          "Lesson 17 密封类.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lesson 17 密封类/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
